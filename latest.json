@@ -1,6 +1,6 @@
 {
-  "version": "0.2.7",
-  "url": "https://github.com/mchelequim/YT-DOWNLOADER-RELEASES/releases/download/v0.2.7/YT-DOWNLOADER-portable.zip",
-  "sha256": "d724f5c632f2fb576a8074c261c03e4830d5611eabf16c2403ca58c55fa02494",
-  "notes": "Correção do atualizador automático, melhorias de estabilidade e correções gerais."
+  "version": "0.2.8",
+  "url": "https://github.com/mchelequim/YT-DOWNLOADER-RELEASES/releases/download/v0.2.8/YT-DOWNLOADER-portable.zip",
+  "sha256": "f199a75a71964bd05f8888a6f46104b4a45c63dd8cbe249c1d79b3ecca1692a7",
+  "notes": "Nova animação do botão Premium e melhorias de estabilidade."
 }
