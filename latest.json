@@ -1,4 +1,6 @@
 {
-  "version": "0.2.4",
-  "notes": "Versão inicial do YT Downloader. O canal de atualizações está configurado."
+  "version": "0.2.5",
+  "url": "https://github.com/mchelequim/YT-DOWNLOADER-RELEASES/releases/download/v0.2.5/YT-DOWNLOADER-portable.zip",
+  "sha256": "8ee0bb9063db07f711d984a86d184bdcfc65b15bec73ab2d65ba29b87b090ba8",
+  "notes": "Melhorias de estabilidade, correções e novidades do YT Downloader."
 }
