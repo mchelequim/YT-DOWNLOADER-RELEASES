@@ -1,6 +1,6 @@
 {
-  "version": "0.2.6",
-  "url": "https://github.com/mchelequim/YT-DOWNLOADER-RELEASES/releases/download/v0.2.6/YT-DOWNLOADER-portable.zip",
-  "sha256": "2fbf396370962ff66af2cbf1518da09fb3cd05c663a4eaa560c6306cf71395b5",
-  "notes": "Correção do processo de atualização automática e melhorias de estabilidade."
+  "version": "0.2.7",
+  "url": "https://github.com/mchelequim/YT-DOWNLOADER-RELEASES/releases/download/v0.2.7/YT-DOWNLOADER-portable.zip",
+  "sha256": "d724f5c632f2fb576a8074c261c03e4830d5611eabf16c2403ca58c55fa02494",
+  "notes": "Correção do atualizador automático, melhorias de estabilidade e correções gerais."
 }
